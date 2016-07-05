@@ -9,6 +9,7 @@
 
 信息明细:
 服务器要求注册 ACK_SC_REG_PING Message.TYPE = ACK Message.FLAG flag = 0 
+
 客户端注册信息 ACK_CS_REG_PONG Message.TYPE = ACK Message.FLAG flag = 1 
 
 
